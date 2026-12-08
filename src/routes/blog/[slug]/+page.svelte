@@ -14,6 +14,9 @@
 
 <div class="pt-6 sm:pt-7">
 	<h1 class="text-xl font-normal mb-1">{data.post.title}</h1>
+	{#if data.post.description}
+		<p class="!mt-0 !mb-1">{data.post.description}</p>
+	{/if}
 	<p class="text-sm !mt-0">{formatDate(data.post.date)}</p>
 	<Content />
 </div>
