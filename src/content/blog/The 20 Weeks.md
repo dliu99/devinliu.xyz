@@ -1,12 +1,12 @@
 ---
-description: Reflecting on my summer after high school and its conclusion
+description: My summer after high school and its conclusion
 date: 2026-12-07
 ---
 ### Intro
 
-I was doing my laundry yesterday when I used up the last of my Tide Pods. I got the pack of 20 at the beginning of my 10-week internship in New York, and my 10-week quarter at UCSB is now just starting to wrap up.
+I bought a pack of 20 Tide Pods at the start of my 10-week internship in New York, and yesterday, while doing laundry, I ran out after 10 weeks at UCSB.
 
-One of my good friends since childhood, Alex, called me up and we spoke about how much we had changed (for better or for worse... iykyk). I had already moved out once, and so the shift to UCSB wasn't the most difficult for me. Still, I think it's worth reflecting on how these two ten-week periods changed me overall:
+Recently one of my good friends since childhood, Alex, called me up and we spoke about how much we had changed since school started (for better or for worse... iykyk). I had already moved out once, and so the shift to UCSB wasn't the most difficult for me. Still, I think it's worth reflecting on how these two ten-week periods changed me overall:
 
 ### New York
 
