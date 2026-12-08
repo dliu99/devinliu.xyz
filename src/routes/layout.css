@@ -55,3 +55,18 @@ body {
 .prose :is(strong, b) {
   font-weight: 600;
 }
+
+/* footnotes: quieter than the body, markers without underlines */
+.prose .footnotes {
+  font-size: 0.8em;
+}
+.prose .footnotes hr {
+  margin: 2em 0 1em;
+}
+.prose :is(.footnote-ref, .footnote-backref) {
+  text-decoration: none;
+}
+.prose .footnote-backref {
+  margin-left: 0.3em;
+  font-variant-emoji: text;
+}
