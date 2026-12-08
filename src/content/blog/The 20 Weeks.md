@@ -10,7 +10,7 @@ One of my good friends since childhood, Alex, called me up and we spoke about ho
 
 ### New York
 
-I've probably memory-holed a bit of how I felt in the period after college applications. In short, I held some resentment and disappointment in the system which had judged me so poorly. In reality, my grades were not great for engineering and my accomplishments probably weren't as exceptional as I believed them to be. 
+I've probably memory-holed a bit of how I felt in the period after college applications. In short, I held some resentment and disappointment in the system which had judged me so harshly. In reality, my grades were not great for engineering and my accomplishments probably weren't as exceptional as I believed them to be. 
 
 Nevertheless, landing this internship in April gave me a renewed sense of direction for the future. And my time there exceeded my expectations in every way! I was hitting the gym near-daily, [peating](https://raypeat.com/), and being with an amazing team who I could enjoy working with late into the night.
 
@@ -18,7 +18,7 @@ Outside of work, which wasn't much, I didn't know what to do. I spent a good amo
 
 I also noticed that outside of work I rarely had any thoughts. It doesn't feel this way in the moment, but snapping out of that mode really makes you reflect and wonder where the time went. It's pretty common to joke around about being a NEET/hating j\*bs and employment these days, and I'm the first person to make this joke, but here I really started to understand the reason why. It is really important that you feel aligned with the work you do.
 
-Around week 8, I went home to see my family and friends and attend YC Startup School with my friend and hackathon teammate Ayush. I also came home with an offer from the founders to stay full-time. Until the last minute, I thought that I was ready to take the year off, stack some bread and kill it at this company. 
+Around week 8, I went home to see my family and friends and attend YC Startup School with my friend Ayush. I also came home with an offer from the founders to stay full-time. Until the last minute, I thought that I was ready to take the year off, stack some bread and kill it at this company. 
 
 The night before I was to leave, I had dinner with my mentor and college counselor Daniel. He asked me a lot of questions about my opinion on the company, what I would do in that year, etc. I think he came at it from a more risk-averse perspective, questioning the startup's future and how much I would really grow in that time, but these were very real and important questions.
 
@@ -28,7 +28,7 @@ I really cannot stress this book enough, as it changed my disposition towards li
 
 ### UCSB
 
-I still don't know the answers to these questions. Seeing this quarter come and go like nothing, I've definitely felt the impression that I was doing way more this summer than I've been doing here. At the same time I've been meeting some [really cool people](https://ucsbaisafety.org/)[^1], reading great books[^2], and learning more about the world[^3]. 
+I still don't know the answers to these questions. Seeing this quarter come and go like nothing, I've definitely felt the impression that I was doing way more that summer than I've been doing here. At the same time I've been meeting some [really cool people](https://ucsbaisafety.org/)[^1], reading great books[^2], and learning more about the world[^3]. 
 
 It is super weird that a year ago, I was thinking about college applications and other similar status competitions. I'm hoping to continue this rate of progress by continuing to learn and take action. Now that I have a decent foothold, I'm looking forward to making my next 10 weeks in sunny Santa Barbara even greater.
 
