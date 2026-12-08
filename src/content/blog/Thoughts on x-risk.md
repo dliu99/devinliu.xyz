@@ -1,7 +1,7 @@
 ---
 description: A short essay on gradual disempowerment
 date: 2026-11-16
-title: Thoughts on x-risk/AI safety
+title: Thoughts on x-risk
 ---
 The following is part of my application for [Swan Fellows](https://swanfellows.com/), a fellowship for founders in AI safety:
 
