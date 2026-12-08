@@ -75,10 +75,7 @@
 			<br />
 			<br />
 			{@render link('mailto:devin78988@gmail.com?subject="Yo"', 'email')}
-			{@render link(
-				'https://drive.google.com/file/d/1EUfbOOTQ5WQKGmnXFB57Z9tBWbAPKX60/view?usp=sharing',
-				'resume'
-			)}
+			{@render link('https://github.com/dliu99/resume/blob/main/resume.pdf', 'resume')}
 			{@render link('https://github.com/dliu99', 'github')}
 			{@render link('https://www.linkedin.com/in/devin-liu-6aa1b9325/', 'linkedin')}
 			{@render link('https://x.com/devinliu420', 'x')}
