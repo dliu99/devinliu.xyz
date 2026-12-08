@@ -28,7 +28,7 @@ I really cannot stress this book enough, as it changed my disposition towards li
 
 ### UCSB
 
-I still don't know the answers to these questions. Seeing this quarter come and go like nothing, I've definitely felt the impression that I was doing way more that summer than I've been doing here. At the same time, though, I've been meeting some [really cool people](https://ucsbaisafety.org/)[^1], reading great books[^2], and learning more about the world[^3]. 
+I still don't know the answers to these questions. Seeing this quarter come and go like nothing, I've definitely felt the impression that I was doing way more that summer than I've been doing here. At the same time though, I've been meeting some [really cool people](https://ucsbaisafety.org/)[^1], reading great books[^2], and learning more about the world[^3]. 
 
 It is super weird that a year ago, I was thinking about college applications and other similar status competitions. I'm hoping to continue this rate of progress by continuing to learn and take action. Now that I have a decent foothold, I'm looking forward to making my next 10 weeks in sunny Santa Barbara even greater.
 
