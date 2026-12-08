@@ -1,6 +1,5 @@
 ---
 description: I'm not sure how to feel about suburbs
-date:
 ---
 I think everybody should live in a great city at least once, or somewhere with the characteristics of one. Namely:
 
