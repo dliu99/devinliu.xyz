@@ -2,9 +2,12 @@ import { fileURLToPath } from 'node:url';
 import adapter from '@sveltejs/adapter-auto';
 import { mdsvex } from 'mdsvex';
 import rehypeExternalLinks from 'rehype-external-links';
+import remarkFootnotes from 'remark-footnotes';
 
 const options = {
 	extensions: ['.md'],
+	// v2 because mdsvex still parses with remark-parse 8
+	remarkPlugins: [remarkFootnotes],
 	rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] }]]
 };
 
@@ -40,7 +43,7 @@ const pages = mdsvex(options);
 // only posts get the layout, it resolves the images Obsidian attaches
 const posts = mdsvex({
 	...options,
-	remarkPlugins: [plainMarkdown],
+	remarkPlugins: [...options.remarkPlugins, plainMarkdown],
 	layout: fileURLToPath(new URL('./src/lib/BlogPost.svelte', import.meta.url))
 });
 
