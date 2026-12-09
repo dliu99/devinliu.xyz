@@ -7,11 +7,9 @@ I think everybody should live in a great city at least once, or somewhere with t
 - Commercial activity
 - Lively streets
 - Multimodal transportation
-- Narrow streets
-- Wide sidewalks
 - Affordable housing
 - Warm/fluorescent lights
-- Presence of nature
+- Nature
 
 I find community spaces to be especially interesting. Coffeehouses, originating in the 15th century, served as a place for intellectuals of all classes to meet, play chess, and discuss politics. Café Central in Vienna was notably frequented by Hitler, Trotsky, Stalin, Tito, and Freud all at around the same time. In San Francisco's Chinatown, you can find Chinese uncs at the park playing cards and sitting on stools that they brought from home. Ex-Eastern Bloc nations and China (from what little I've seen online or from walking around in China) have a shared emphasis on apartments with courtyards and parks for people to gather.
 

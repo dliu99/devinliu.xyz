@@ -4,7 +4,7 @@ date: 2026-12-07
 ---
 ### Intro
 
-I bought a pack of 20 Tide Pods at the start of my 10-week internship in New York, and yesterday, while doing laundry, I ran out after 10 weeks at UCSB.
+I was doing my laundry yesterday and finally ran out of my 20-pack of Tide Pods. I remembered that I bought it at the beginning of my 10 week internship this summer, and that I'm now coming to the end of my 10 week quarter at UCSB. Now I am writing this.
 
 Recently one of my good friends since childhood, Alex, called me up and we spoke about how much we had changed since school started (for better or for worse... iykyk). I had already moved out once, and so the shift to UCSB wasn't the most consequential for me. Still, I think it's worth reflecting on how these two ten-week periods changed me overall:
 
