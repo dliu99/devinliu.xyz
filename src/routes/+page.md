@@ -2,12 +2,14 @@
   import { age } from '$lib';
 </script>
 
-Hi! I'm Devin, from Danville, California. 
+Hi! I'm Devin, from Danville, California.
 
-Right now, I'm a freshman studying Computer Engineering at UC Santa Barbara. Recently I've been learning about reinforcement learning in robotics.
+Right now, I'm a freshman studying Computer Engineering at UC Santa Barbara. Recently I've been reading about robot learning.
 
-In the [past](/past), I worked on personal agents, built an app for high school students, hosted a hackathon, and ran many odd online money schemes. Pre-LLM, my very first projects were Roblox cheats and Discord bots.
+I value thoughtfulness, vitality, and courage.
 
-I'm interested in ai, politics, history, geography, startups, philosophy, and health. In my free time I [play map games](https://trackerfront.com/profile/87354b38), lift, and read.
+In the [past](/past), I worked on personal agents, built a grades app for high school students, hosted a hackathon, and ran many odd online money schemes. Pre-LLM, my very first projects were Roblox cheats and Discord bots.
+
+I think about politics, philosophy, health, great cities, and the singularity. In my free time I [play map games](https://ofstats.io/player/x78cpGaW), lift, and read.
 
 [Don't be a stranger!](mailto:devin78988@gmail.com?subject=sup%20Devin&body=I%20thought%20your%20website%20was%20cool.%0A%0ASincerely,%0AYour%20Name%20Here) I'm always eager to meet new people and hear new ideas.
