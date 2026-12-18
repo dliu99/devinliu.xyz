@@ -16,4 +16,4 @@ Our obligations have implicit purposes beyond themselves. The community aspects 
 
 The gradual disempowerment paper uses the word *superstimuli* to describe a future type of AI-created content (far more potent than current social media) that permanently locks humans into passive consumption. AI x-risk aside, does our content landscape today not already resemble a primitive superstimuli? Does *anyone* today truly believe they are benefitting from consuming such content?
 
-Especially in a post-ASI world, we must build a physical world as an antidote to the digital: one that exudes beauty, serendipity, and human agency in every corner of civilization. Until we create the conditions for people to live fulfilling, earnest lives, we should be extremely worried about an AI future misaligned with true human happiness.
+Especially in a post-ASI world, we must build a physical world as an antidote to the digital: one that exudes beauty, serendipity, and human agency in every corner of civilization. Until we create the conditions for people to live fulfilling lives, we should be extremely worried about an AI future misaligned with true human happiness.
